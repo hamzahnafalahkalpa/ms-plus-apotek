@@ -1,0 +1,21 @@
+{
+    "name": "wellmed-plus/ms-plus-apotek",
+    "autoload": {
+        "psr-4": {
+            "WellmedPlus\\MsPlusApotek\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Hamzah Nur Alfalah",
+            "email": "hamzahnafalah@gmail.com"
+        }
+    ],
+    "require": {
+        "wellmed-plus/ms-plus-point-of-sale": "dev-main",
+        "wellmed-plus/ms-plus-emr": "dev-main",
+        "wellmed-plus/ms-plus-scm": "dev-main"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": false
+}
